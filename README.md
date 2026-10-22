@@ -12,3 +12,10 @@ A Place where info can free flow: lists of useful links, how-to's and experiment
 - https://agilemanifesto.org/
 - https://scrumguides.org/download.html
 - https://refactoring.guru/
+
+## Lazy Programming
+
+- [Lazy Programmers Are Often the Smartest](https://medium.com/@tsecretdeveloper/lazy-programmers-are-often-the-smartest-8d816520c062) 
+- [Principles of Lazy Programming: Embracing Efficiency and Simplicity](https://medium.com/@sandrodz/principles-of-lazy-programming-embracing-efficiency-and-simplicity-e9a4fdefea7d)
+- [Should you hire a lazy developer?](https://dev.to/parkersoftware/should-you-hire-a-lazy-developer-e8o)
+- [Lazy Coders Are Problematic, but So Are Efficient Coders — Secret Developer site](https://www.thesecretdeveloper.com/blog/lazy-coders-are-problematic-but-so-are-efficient-coders)
